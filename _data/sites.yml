@@ -3038,6 +3038,11 @@
   size: 311
   last_checked: 2022-03-25
 
+- domain: proflightsearch.com
+  url: https://proflightsearch.com/
+  size: 378
+  last_checked: 2026-06-05
+
 - domain: pubindexapi.com
   url: https://www.pubindexapi.com/
   size: 103
